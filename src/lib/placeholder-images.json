@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "login-hero",
+      "description": "Community volunteers working together after a natural disaster.",
+      "imageUrl": "https://picsum.photos/seed/101/1920/1080",
+      "imageHint": "community volunteers"
+    },
+    {
+      "id": "module-earthquake",
+      "description": "A cracked road after an earthquake.",
+      "imageUrl": "https://picsum.photos/seed/102/600/400",
+      "imageHint": "earthquake aftermath"
+    },
+    {
+      "id": "module-fire",
+      "description": "Firefighters extinguishing a house fire.",
+      "imageUrl": "https://picsum.photos/seed/103/600/400",
+      "imageHint": "firefighters work"
+    },
+    {
+      "id": "module-flood",
+      "description": "A flooded street with submerged cars.",
+      "imageUrl": "https://picsum.photos/seed/104/600/400",
+      "imageHint": "flood street"
+    },
+    {
+      "id": "module-first-aid",
+      "description": "A first aid kit with medical supplies.",
+      "imageUrl": "https://picsum.photos/seed/105/600/400",
+      "imageHint": "first aid"
+    },
+    {
+      "id": "drill-earthquake",
+      "description": "People taking cover under a table during an earthquake drill.",
+      "imageUrl": "https://picsum.photos/seed/106/1200/800",
+      "imageHint": "earthquake drill"
+    },
+    {
+      "id": "drill-fire",
+      "description": "A person using a fire extinguisher.",
+      "imageUrl": "https://picsum.photos/seed/107/1200/800",
+      "imageHint": "fire extinguisher"
+    },
+    {
+      "id": "drill-flood",
+      "description": "A person moving to higher ground during a flood.",
+      "imageUrl": "https://picsum.photos/seed/108/1200/800",
+      "imageHint": "evacuation rescue"
+    },
+    {
+      "id": "dashboard-welcome",
+      "description": "An abstract image representing safety and protection.",
+      "imageUrl": "https://picsum.photos/seed/109/800/400",
+      "imageHint": "abstract safety"
+    }
+  ]
 }
